@@ -1,15 +1,150 @@
 {
- "generatedAt": "2026-12-01T12:17:45+00:00",
- "serviceDate": "2026-12-01",
+ "generatedAt": "2026-12-10T11:47:34+00:00",
+ "serviceDate": "2026-12-10",
  "source": "oncf-voyages.ma",
  "realtime": false,
  "example": false,
  "trains": [
   {
+   "number": "6723",
+   "product": "TNR",
+   "type": "tnr",
+   "stops": [
+    {
+     "oncf": "231",
+     "station": "Rabat Ville",
+     "arr": null,
+     "dep": "11:22"
+    },
+    {
+     "oncf": "237",
+     "station": "Sale",
+     "arr": null,
+     "dep": "11:30"
+    },
+    {
+     "oncf": "238",
+     "station": "Sale Tabriquet",
+     "arr": null,
+     "dep": "11:34"
+    },
+    {
+     "oncf": "250",
+     "station": "Kenitra",
+     "arr": "11:54",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "679",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "229",
+     "station": "Rabat Agdal",
+     "arr": null,
+     "dep": "11:26"
+    },
+    {
+     "oncf": "231",
+     "station": "Rabat Ville",
+     "arr": null,
+     "dep": "11:33"
+    },
+    {
+     "oncf": "237",
+     "station": "Sale",
+     "arr": null,
+     "dep": "11:41"
+    },
+    {
+     "oncf": "238",
+     "station": "Sale Tabriquet",
+     "arr": null,
+     "dep": "11:45"
+    },
+    {
+     "oncf": "250",
+     "station": "Kenitra",
+     "arr": "12:05",
+     "dep": "12:08"
+    },
+    {
+     "oncf": "259",
+     "station": "Sidi Yahya El Gharb",
+     "arr": null,
+     "dep": "12:27"
+    },
+    {
+     "oncf": "264",
+     "station": "Sidi Slimane",
+     "arr": null,
+     "dep": "12:47"
+    },
+    {
+     "oncf": "350",
+     "station": "Sidi Kacem",
+     "arr": null,
+     "dep": "13:05"
+    },
+    {
+     "oncf": "362",
+     "station": "Meknes Al Amir",
+     "arr": null,
+     "dep": "13:44"
+    },
+    {
+     "oncf": "363",
+     "station": "Meknes",
+     "arr": null,
+     "dep": "13:53"
+    },
+    {
+     "oncf": "380",
+     "station": "Fes",
+     "arr": "14:33",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "5884",
+   "product": "Al Boraq",
+   "type": "boraq",
+   "stops": [
+    {
+     "oncf": "250",
+     "station": "Kenitra",
+     "arr": null,
+     "dep": "11:28"
+    },
+    {
+     "oncf": "303",
+     "station": "Tanger Ville",
+     "arr": "12:17",
+     "dep": null
+    }
+   ]
+  },
+  {
    "number": "676",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
+    {
+     "oncf": "200",
+     "station": "Casa Voyageurs",
+     "arr": null,
+     "dep": "11:28"
+    },
+    {
+     "oncf": "213",
+     "station": "Ain Sebaa",
+     "arr": null,
+     "dep": "11:37"
+    },
     {
      "oncf": "217",
      "station": "Mohammedia",
@@ -85,6 +220,416 @@
    ]
   },
   {
+   "number": "546",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "250",
+     "station": "Kenitra",
+     "arr": null,
+     "dep": "11:35"
+    },
+    {
+     "oncf": "339",
+     "station": "Mechra Bel Ksiri",
+     "arr": null,
+     "dep": "12:31"
+    },
+    {
+     "oncf": "337",
+     "station": "Souk El Arbaa",
+     "arr": null,
+     "dep": "12:44"
+    },
+    {
+     "oncf": "325",
+     "station": "Ksar El Kebir",
+     "arr": null,
+     "dep": "13:20"
+    },
+    {
+     "oncf": "317",
+     "station": "Asilah",
+     "arr": null,
+     "dep": "14:11"
+    },
+    {
+     "oncf": "303",
+     "station": "Tanger Ville",
+     "arr": "14:43",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "4302",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "490",
+     "station": "Oujda",
+     "arr": null,
+     "dep": "11:35"
+    },
+    {
+     "oncf": "459",
+     "station": "El Aioun",
+     "arr": null,
+     "dep": "12:30"
+    },
+    {
+     "oncf": "451",
+     "station": "Taourirt",
+     "arr": null,
+     "dep": "13:30"
+    },
+    {
+     "oncf": "441",
+     "station": "Guercif",
+     "arr": null,
+     "dep": "14:36"
+    },
+    {
+     "oncf": "431",
+     "station": "Taza",
+     "arr": null,
+     "dep": "15:29"
+    },
+    {
+     "oncf": "423",
+     "station": "Oued Amlil",
+     "arr": null,
+     "dep": "15:58"
+    },
+    {
+     "oncf": "380",
+     "station": "Fes",
+     "arr": "17:29",
+     "dep": null
+    },
+    {
+     "oncf": "350",
+     "station": "Sidi Kacem",
+     "arr": null,
+     "dep": "19:36"
+    },
+    {
+     "oncf": "339",
+     "station": "Mechra Bel Ksiri",
+     "arr": null,
+     "dep": "20:15"
+    },
+    {
+     "oncf": "337",
+     "station": "Souk El Arbaa",
+     "arr": null,
+     "dep": "20:29"
+    },
+    {
+     "oncf": "325",
+     "station": "Ksar El Kebir",
+     "arr": null,
+     "dep": "21:19"
+    },
+    {
+     "oncf": "317",
+     "station": "Asilah",
+     "arr": null,
+     "dep": "22:07"
+    },
+    {
+     "oncf": "303",
+     "station": "Tanger Ville",
+     "arr": "22:41",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "4416",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "380",
+     "station": "Fes",
+     "arr": null,
+     "dep": "11:35"
+    },
+    {
+     "oncf": "367",
+     "station": "Ain Taoujdate",
+     "arr": null,
+     "dep": "11:48"
+    },
+    {
+     "oncf": "365",
+     "station": "Sebaa Aioun",
+     "arr": null,
+     "dep": "11:59"
+    },
+    {
+     "oncf": "363",
+     "station": "Meknes",
+     "arr": null,
+     "dep": "12:13"
+    },
+    {
+     "oncf": "362",
+     "station": "Meknes Al Amir",
+     "arr": null,
+     "dep": "12:18"
+    },
+    {
+     "oncf": "350",
+     "station": "Sidi Kacem",
+     "arr": null,
+     "dep": "13:00"
+    },
+    {
+     "oncf": "264",
+     "station": "Sidi Slimane",
+     "arr": null,
+     "dep": "13:13"
+    },
+    {
+     "oncf": "250",
+     "station": "Kenitra",
+     "arr": "13:57",
+     "dep": null
+    },
+    {
+     "oncf": "200",
+     "station": "Casa Voyageurs",
+     "arr": null,
+     "dep": "15:43"
+    },
+    {
+     "oncf": "191",
+     "station": "Casa Oasis",
+     "arr": null,
+     "dep": "15:54"
+    },
+    {
+     "oncf": "183",
+     "station": "Berrechid",
+     "arr": null,
+     "dep": "16:23"
+    },
+    {
+     "oncf": "139",
+     "station": "Settat",
+     "arr": null,
+     "dep": "16:49"
+    },
+    {
+     "oncf": "120",
+     "station": "Benguerir",
+     "arr": null,
+     "dep": "17:51"
+    },
+    {
+     "oncf": "110",
+     "station": "Marrakech",
+     "arr": "18:37",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "4306",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "365",
+     "station": "Sebaa Aioun",
+     "arr": null,
+     "dep": "11:39"
+    },
+    {
+     "oncf": "367",
+     "station": "Ain Taoujdate",
+     "arr": null,
+     "dep": "11:50"
+    },
+    {
+     "oncf": "380",
+     "station": "Fes",
+     "arr": "12:04",
+     "dep": "12:55"
+    },
+    {
+     "oncf": "423",
+     "station": "Oued Amlil",
+     "arr": null,
+     "dep": "14:51"
+    },
+    {
+     "oncf": "431",
+     "station": "Taza",
+     "arr": null,
+     "dep": "15:32"
+    },
+    {
+     "oncf": "441",
+     "station": "Guercif",
+     "arr": null,
+     "dep": "16:34"
+    },
+    {
+     "oncf": "451",
+     "station": "Taourirt",
+     "arr": null,
+     "dep": "17:17"
+    },
+    {
+     "oncf": "459",
+     "station": "El Aioun",
+     "arr": null,
+     "dep": "18:07"
+    },
+    {
+     "oncf": "490",
+     "station": "Oujda",
+     "arr": "18:50",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "583",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "451",
+     "station": "Taourirt",
+     "arr": null,
+     "dep": "11:39"
+    },
+    {
+     "oncf": "441",
+     "station": "Guercif",
+     "arr": null,
+     "dep": "12:28"
+    },
+    {
+     "oncf": "431",
+     "station": "Taza",
+     "arr": null,
+     "dep": "13:42"
+    },
+    {
+     "oncf": "423",
+     "station": "Oued Amlil",
+     "arr": null,
+     "dep": "14:10"
+    },
+    {
+     "oncf": "380",
+     "station": "Fes",
+     "arr": "15:44",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "708",
+   "product": "TNR",
+   "type": "tnr",
+   "stops": [
+    {
+     "oncf": "191",
+     "station": "Casa Oasis",
+     "arr": null,
+     "dep": "11:42"
+    },
+    {
+     "oncf": "200",
+     "station": "Casa Voyageurs",
+     "arr": "11:51",
+     "dep": "11:53"
+    },
+    {
+     "oncf": "206",
+     "station": "Casa Port",
+     "arr": "12:12",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "633",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "200",
+     "station": "Casa Voyageurs",
+     "arr": null,
+     "dep": "11:43"
+    },
+    {
+     "oncf": "191",
+     "station": "Casa Oasis",
+     "arr": null,
+     "dep": "11:54"
+    },
+    {
+     "oncf": "183",
+     "station": "Berrechid",
+     "arr": null,
+     "dep": "12:23"
+    },
+    {
+     "oncf": "139",
+     "station": "Settat",
+     "arr": null,
+     "dep": "12:49"
+    },
+    {
+     "oncf": "120",
+     "station": "Benguerir",
+     "arr": null,
+     "dep": "13:51"
+    },
+    {
+     "oncf": "110",
+     "station": "Marrakech",
+     "arr": "14:37",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "678",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "362",
+     "station": "Meknes Al Amir",
+     "arr": null,
+     "dep": "11:44"
+    },
+    {
+     "oncf": "363",
+     "station": "Meknes",
+     "arr": null,
+     "dep": "11:53"
+    },
+    {
+     "oncf": "380",
+     "station": "Fes",
+     "arr": "12:33",
+     "dep": null
+    }
+   ]
+  },
+  {
    "number": "662",
    "product": "TNR",
    "type": "tnr",
@@ -110,56 +655,178 @@
    ]
   },
   {
-   "number": "639",
-   "product": "TNR",
-   "type": "tnr",
+   "number": "6207",
+   "product": "Al Atlas",
+   "type": "atlas",
    "stops": [
     {
-     "oncf": "223",
-     "station": "Skhirat",
+     "oncf": "264",
+     "station": "Sidi Slimane",
      "arr": null,
-     "dep": "11:48"
+     "dep": "11:47"
     },
     {
-     "oncf": "227",
-     "station": "Temara",
-     "arr": null,
-     "dep": "11:57"
-    },
-    {
-     "oncf": "228",
-     "station": "Rabat Riad",
+     "oncf": "350",
+     "station": "Sidi Kacem",
      "arr": null,
      "dep": "12:05"
+    },
+    {
+     "oncf": "362",
+     "station": "Meknes Al Amir",
+     "arr": null,
+     "dep": "12:44"
+    },
+    {
+     "oncf": "363",
+     "station": "Meknes",
+     "arr": null,
+     "dep": "12:53"
+    },
+    {
+     "oncf": "365",
+     "station": "Sebaa Aioun",
+     "arr": null,
+     "dep": "13:05"
+    },
+    {
+     "oncf": "367",
+     "station": "Ain Taoujdate",
+     "arr": null,
+     "dep": "13:16"
+    },
+    {
+     "oncf": "380",
+     "station": "Fes",
+     "arr": "13:33",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "5917",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "183",
+     "station": "Berrechid",
+     "arr": null,
+     "dep": "11:49"
+    },
+    {
+     "oncf": "191",
+     "station": "Casa Oasis",
+     "arr": null,
+     "dep": "12:14"
+    },
+    {
+     "oncf": "200",
+     "station": "Casa Voyageurs",
+     "arr": "12:24",
+     "dep": "12:28"
+    },
+    {
+     "oncf": "213",
+     "station": "Ain Sebaa",
+     "arr": null,
+     "dep": "12:37"
+    },
+    {
+     "oncf": "217",
+     "station": "Mohammedia",
+     "arr": null,
+     "dep": "12:47"
     },
     {
      "oncf": "229",
      "station": "Rabat Agdal",
      "arr": null,
-     "dep": "12:16"
+     "dep": "13:26"
     },
     {
      "oncf": "231",
      "station": "Rabat Ville",
      "arr": null,
-     "dep": "12:21"
+     "dep": "13:33"
     },
     {
      "oncf": "237",
      "station": "Sale",
      "arr": null,
-     "dep": "12:29"
+     "dep": "13:41"
     },
     {
      "oncf": "238",
      "station": "Sale Tabriquet",
      "arr": null,
-     "dep": "12:33"
+     "dep": "13:45"
     },
     {
      "oncf": "250",
      "station": "Kenitra",
-     "arr": "12:54",
+     "arr": "14:05",
+     "dep": "14:08"
+    },
+    {
+     "oncf": "259",
+     "station": "Sidi Yahya El Gharb",
+     "arr": null,
+     "dep": "14:27"
+    },
+    {
+     "oncf": "264",
+     "station": "Sidi Slimane",
+     "arr": null,
+     "dep": "14:47"
+    },
+    {
+     "oncf": "350",
+     "station": "Sidi Kacem",
+     "arr": "15:03",
+     "dep": "15:05"
+    },
+    {
+     "oncf": "362",
+     "station": "Meknes Al Amir",
+     "arr": null,
+     "dep": "15:44"
+    },
+    {
+     "oncf": "363",
+     "station": "Meknes",
+     "arr": null,
+     "dep": "15:53"
+    },
+    {
+     "oncf": "380",
+     "station": "Fes",
+     "arr": "16:33",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "4413",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "139",
+     "station": "Settat",
+     "arr": null,
+     "dep": "11:49"
+    },
+    {
+     "oncf": "120",
+     "station": "Benguerir",
+     "arr": null,
+     "dep": "12:51"
+    },
+    {
+     "oncf": "110",
+     "station": "Marrakech",
+     "arr": "13:37",
      "dep": null
     }
    ]
@@ -274,99 +941,100 @@
    ]
   },
   {
-   "number": "708",
-   "product": "TNR",
-   "type": "tnr",
+   "number": "4411",
+   "product": "Al Atlas",
+   "type": "atlas",
    "stops": [
     {
-     "oncf": "200",
-     "station": "Casa Voyageurs",
+     "oncf": "120",
+     "station": "Benguerir",
      "arr": null,
-     "dep": "11:53"
+     "dep": "11:51"
     },
     {
-     "oncf": "206",
-     "station": "Casa Port",
-     "arr": "12:12",
+     "oncf": "110",
+     "station": "Marrakech",
+     "arr": "12:37",
      "dep": null
     }
    ]
   },
   {
-   "number": "4416",
-   "product": "Al Atlas",
-   "type": "atlas",
+   "number": "639",
+   "product": "TNR",
+   "type": "tnr",
    "stops": [
     {
-     "oncf": "365",
-     "station": "Sebaa Aioun",
+     "oncf": "227",
+     "station": "Temara",
      "arr": null,
-     "dep": "11:59"
+     "dep": "11:57"
     },
     {
-     "oncf": "363",
-     "station": "Meknes",
+     "oncf": "228",
+     "station": "Rabat Riad",
      "arr": null,
-     "dep": "12:13"
+     "dep": "12:05"
     },
     {
-     "oncf": "362",
-     "station": "Meknes Al Amir",
+     "oncf": "229",
+     "station": "Rabat Agdal",
      "arr": null,
-     "dep": "12:18"
+     "dep": "12:16"
     },
     {
-     "oncf": "350",
-     "station": "Sidi Kacem",
+     "oncf": "231",
+     "station": "Rabat Ville",
      "arr": null,
-     "dep": "13:00"
+     "dep": "12:21"
     },
     {
-     "oncf": "264",
-     "station": "Sidi Slimane",
+     "oncf": "237",
+     "station": "Sale",
      "arr": null,
-     "dep": "13:13"
+     "dep": "12:29"
+    },
+    {
+     "oncf": "238",
+     "station": "Sale Tabriquet",
+     "arr": null,
+     "dep": "12:33"
     },
     {
      "oncf": "250",
      "station": "Kenitra",
-     "arr": "13:57",
+     "arr": "12:54",
      "dep": null
-    },
+    }
+   ]
+  },
+  {
+   "number": "715",
+   "product": "Navette aeroport",
+   "type": "airport",
+   "stops": [
     {
      "oncf": "200",
      "station": "Casa Voyageurs",
      "arr": null,
-     "dep": "15:43"
+     "dep": "11:57"
     },
     {
      "oncf": "191",
      "station": "Casa Oasis",
      "arr": null,
-     "dep": "15:54"
+     "dep": "12:08"
     },
     {
-     "oncf": "183",
-     "station": "Berrechid",
+     "oncf": "187",
+     "station": "Bouskoura",
      "arr": null,
-     "dep": "16:23"
+     "dep": "12:23"
     },
     {
-     "oncf": "139",
-     "station": "Settat",
-     "arr": null,
-     "dep": "16:49"
-    },
-    {
-     "oncf": "120",
-     "station": "Benguerir",
-     "arr": null,
-     "dep": "17:51"
-    },
-    {
-     "oncf": "110",
-     "station": "Marrakech",
-     "arr": "18:37",
+     "oncf": "190",
+     "station": "Aeroport Mohammed V",
+     "arr": "12:40",
      "dep": null
     }
    ]
@@ -562,44 +1230,50 @@
    ]
   },
   {
-   "number": "6207",
-   "product": "Al Atlas",
-   "type": "atlas",
+   "number": "738",
+   "product": "TNR",
+   "type": "tnr",
    "stops": [
     {
-     "oncf": "350",
-     "station": "Sidi Kacem",
+     "oncf": "139",
+     "station": "Settat",
      "arr": null,
-     "dep": "12:05"
+     "dep": "12:02"
     },
     {
-     "oncf": "362",
-     "station": "Meknes Al Amir",
+     "oncf": "183",
+     "station": "Berrechid",
      "arr": null,
-     "dep": "12:44"
+     "dep": "12:23"
     },
     {
-     "oncf": "363",
-     "station": "Meknes",
+     "oncf": "187",
+     "station": "Bouskoura",
      "arr": null,
-     "dep": "12:53"
+     "dep": "12:39"
     },
     {
-     "oncf": "365",
-     "station": "Sebaa Aioun",
+     "oncf": "194",
+     "station": "Ennassim",
      "arr": null,
-     "dep": "13:05"
+     "dep": "12:48"
     },
     {
-     "oncf": "367",
-     "station": "Ain Taoujdate",
+     "oncf": "191",
+     "station": "Casa Oasis",
      "arr": null,
-     "dep": "13:16"
+     "dep": "12:58"
     },
     {
-     "oncf": "380",
-     "station": "Fes",
-     "arr": "13:33",
+     "oncf": "200",
+     "station": "Casa Voyageurs",
+     "arr": "13:10",
+     "dep": "13:12"
+    },
+    {
+     "oncf": "206",
+     "station": "Casa Port",
+     "arr": "13:28",
      "dep": null
     }
    ]
@@ -609,6 +1283,12 @@
    "product": "TNR",
    "type": "tnr",
    "stops": [
+    {
+     "oncf": "229",
+     "station": "Rabat Agdal",
+     "arr": null,
+     "dep": "12:02"
+    },
     {
      "oncf": "228",
      "station": "Rabat Riad",
@@ -654,50 +1334,81 @@
    ]
   },
   {
-   "number": "679",
+   "number": "1167",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
     {
-     "oncf": "250",
-     "station": "Kenitra",
+     "oncf": "159",
+     "station": "Sidi Hajjaj",
      "arr": null,
-     "dep": "12:08"
+     "dep": "12:05"
     },
     {
-     "oncf": "259",
-     "station": "Sidi Yahya El Gharb",
+     "oncf": "155",
+     "station": "Ras El Ain",
      "arr": null,
-     "dep": "12:27"
+     "dep": "12:23"
     },
     {
-     "oncf": "264",
-     "station": "Sidi Slimane",
+     "oncf": "140",
+     "station": "Sidi El Aidi",
      "arr": null,
-     "dep": "12:47"
+     "dep": "12:59"
     },
     {
-     "oncf": "350",
-     "station": "Sidi Kacem",
-     "arr": null,
-     "dep": "13:05"
+     "oncf": "183",
+     "station": "Berrechid",
+     "arr": "13:11",
+     "dep": "13:12"
     },
     {
-     "oncf": "362",
-     "station": "Meknes Al Amir",
+     "oncf": "187",
+     "station": "Bouskoura",
      "arr": null,
-     "dep": "13:44"
+     "dep": "13:31"
     },
     {
-     "oncf": "363",
-     "station": "Meknes",
+     "oncf": "194",
+     "station": "Ennassim",
      "arr": null,
-     "dep": "13:53"
+     "dep": "13:38"
     },
     {
-     "oncf": "380",
-     "station": "Fes",
-     "arr": "14:33",
+     "oncf": "191",
+     "station": "Casa Oasis",
+     "arr": null,
+     "dep": "13:50"
+    },
+    {
+     "oncf": "200",
+     "station": "Casa Voyageurs",
+     "arr": "14:01",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "567",
+   "product": "Al Atlas (regional)",
+   "type": "regional",
+   "stops": [
+    {
+     "oncf": "120",
+     "station": "Benguerir",
+     "arr": null,
+     "dep": "12:10"
+    },
+    {
+     "oncf": "77",
+     "station": "Youssoufia",
+     "arr": null,
+     "dep": "12:56"
+    },
+    {
+     "oncf": "57",
+     "station": "Safi",
+     "arr": "14:12",
      "dep": null
     }
    ]
@@ -820,103 +1531,6 @@
    ]
   },
   {
-   "number": "5917",
-   "product": "Al Atlas",
-   "type": "atlas",
-   "stops": [
-    {
-     "oncf": "191",
-     "station": "Casa Oasis",
-     "arr": null,
-     "dep": "12:14"
-    },
-    {
-     "oncf": "200",
-     "station": "Casa Voyageurs",
-     "arr": "12:24",
-     "dep": "12:28"
-    },
-    {
-     "oncf": "213",
-     "station": "Ain Sebaa",
-     "arr": null,
-     "dep": "12:37"
-    },
-    {
-     "oncf": "217",
-     "station": "Mohammedia",
-     "arr": null,
-     "dep": "12:47"
-    },
-    {
-     "oncf": "229",
-     "station": "Rabat Agdal",
-     "arr": null,
-     "dep": "13:26"
-    },
-    {
-     "oncf": "231",
-     "station": "Rabat Ville",
-     "arr": null,
-     "dep": "13:33"
-    },
-    {
-     "oncf": "237",
-     "station": "Sale",
-     "arr": null,
-     "dep": "13:41"
-    },
-    {
-     "oncf": "238",
-     "station": "Sale Tabriquet",
-     "arr": null,
-     "dep": "13:45"
-    },
-    {
-     "oncf": "250",
-     "station": "Kenitra",
-     "arr": "14:05",
-     "dep": "14:08"
-    },
-    {
-     "oncf": "259",
-     "station": "Sidi Yahya El Gharb",
-     "arr": null,
-     "dep": "14:27"
-    },
-    {
-     "oncf": "264",
-     "station": "Sidi Slimane",
-     "arr": null,
-     "dep": "14:47"
-    },
-    {
-     "oncf": "350",
-     "station": "Sidi Kacem",
-     "arr": "15:03",
-     "dep": "15:05"
-    },
-    {
-     "oncf": "362",
-     "station": "Meknes Al Amir",
-     "arr": null,
-     "dep": "15:44"
-    },
-    {
-     "oncf": "363",
-     "station": "Meknes",
-     "arr": null,
-     "dep": "15:53"
-    },
-    {
-     "oncf": "380",
-     "station": "Fes",
-     "arr": "16:33",
-     "dep": null
-    }
-   ]
-  },
-  {
    "number": "701",
    "product": "TNR",
    "type": "tnr",
@@ -991,148 +1605,6 @@
      "oncf": "206",
      "station": "Casa Port",
      "arr": "14:16",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "738",
-   "product": "TNR",
-   "type": "tnr",
-   "stops": [
-    {
-     "oncf": "183",
-     "station": "Berrechid",
-     "arr": null,
-     "dep": "12:23"
-    },
-    {
-     "oncf": "187",
-     "station": "Bouskoura",
-     "arr": null,
-     "dep": "12:39"
-    },
-    {
-     "oncf": "194",
-     "station": "Ennassim",
-     "arr": null,
-     "dep": "12:48"
-    },
-    {
-     "oncf": "191",
-     "station": "Casa Oasis",
-     "arr": null,
-     "dep": "12:58"
-    },
-    {
-     "oncf": "200",
-     "station": "Casa Voyageurs",
-     "arr": "13:10",
-     "dep": "13:12"
-    },
-    {
-     "oncf": "206",
-     "station": "Casa Port",
-     "arr": "13:28",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "1167",
-   "product": "Al Atlas",
-   "type": "atlas",
-   "stops": [
-    {
-     "oncf": "155",
-     "station": "Ras El Ain",
-     "arr": null,
-     "dep": "12:23"
-    },
-    {
-     "oncf": "140",
-     "station": "Sidi El Aidi",
-     "arr": null,
-     "dep": "12:59"
-    },
-    {
-     "oncf": "183",
-     "station": "Berrechid",
-     "arr": "13:11",
-     "dep": "13:12"
-    },
-    {
-     "oncf": "187",
-     "station": "Bouskoura",
-     "arr": null,
-     "dep": "13:31"
-    },
-    {
-     "oncf": "194",
-     "station": "Ennassim",
-     "arr": null,
-     "dep": "13:38"
-    },
-    {
-     "oncf": "191",
-     "station": "Casa Oasis",
-     "arr": null,
-     "dep": "13:50"
-    },
-    {
-     "oncf": "200",
-     "station": "Casa Voyageurs",
-     "arr": "14:01",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "633",
-   "product": "Al Atlas",
-   "type": "atlas",
-   "stops": [
-    {
-     "oncf": "183",
-     "station": "Berrechid",
-     "arr": null,
-     "dep": "12:23"
-    },
-    {
-     "oncf": "139",
-     "station": "Settat",
-     "arr": null,
-     "dep": "12:49"
-    },
-    {
-     "oncf": "120",
-     "station": "Benguerir",
-     "arr": null,
-     "dep": "13:51"
-    },
-    {
-     "oncf": "110",
-     "station": "Marrakech",
-     "arr": "14:37",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "715",
-   "product": "Navette aeroport",
-   "type": "airport",
-   "stops": [
-    {
-     "oncf": "187",
-     "station": "Bouskoura",
-     "arr": null,
-     "dep": "12:23"
-    },
-    {
-     "oncf": "190",
-     "station": "Aeroport Mohammed V",
-     "arr": "12:40",
      "dep": null
     }
    ]
@@ -1448,116 +1920,6 @@
    ]
   },
   {
-   "number": "583",
-   "product": "Al Atlas",
-   "type": "atlas",
-   "stops": [
-    {
-     "oncf": "441",
-     "station": "Guercif",
-     "arr": null,
-     "dep": "12:28"
-    },
-    {
-     "oncf": "431",
-     "station": "Taza",
-     "arr": null,
-     "dep": "13:42"
-    },
-    {
-     "oncf": "423",
-     "station": "Oued Amlil",
-     "arr": null,
-     "dep": "14:10"
-    },
-    {
-     "oncf": "380",
-     "station": "Fes",
-     "arr": "15:44",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "4302",
-   "product": "Al Atlas",
-   "type": "atlas",
-   "stops": [
-    {
-     "oncf": "459",
-     "station": "El Aioun",
-     "arr": null,
-     "dep": "12:30"
-    },
-    {
-     "oncf": "451",
-     "station": "Taourirt",
-     "arr": null,
-     "dep": "13:30"
-    },
-    {
-     "oncf": "441",
-     "station": "Guercif",
-     "arr": null,
-     "dep": "14:36"
-    },
-    {
-     "oncf": "431",
-     "station": "Taza",
-     "arr": null,
-     "dep": "15:29"
-    },
-    {
-     "oncf": "423",
-     "station": "Oued Amlil",
-     "arr": null,
-     "dep": "15:58"
-    },
-    {
-     "oncf": "380",
-     "station": "Fes",
-     "arr": "17:29",
-     "dep": null
-    },
-    {
-     "oncf": "350",
-     "station": "Sidi Kacem",
-     "arr": null,
-     "dep": "19:36"
-    },
-    {
-     "oncf": "339",
-     "station": "Mechra Bel Ksiri",
-     "arr": null,
-     "dep": "20:15"
-    },
-    {
-     "oncf": "337",
-     "station": "Souk El Arbaa",
-     "arr": null,
-     "dep": "20:29"
-    },
-    {
-     "oncf": "325",
-     "station": "Ksar El Kebir",
-     "arr": null,
-     "dep": "21:19"
-    },
-    {
-     "oncf": "317",
-     "station": "Asilah",
-     "arr": null,
-     "dep": "22:07"
-    },
-    {
-     "oncf": "303",
-     "station": "Tanger Ville",
-     "arr": "22:41",
-     "dep": null
-    }
-   ]
-  },
-  {
    "number": "698",
    "product": "TNR",
    "type": "tnr",
@@ -1620,43 +1982,6 @@
      "oncf": "250",
      "station": "Kenitra",
      "arr": "14:17",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "546",
-   "product": "Al Atlas",
-   "type": "atlas",
-   "stops": [
-    {
-     "oncf": "339",
-     "station": "Mechra Bel Ksiri",
-     "arr": null,
-     "dep": "12:31"
-    },
-    {
-     "oncf": "337",
-     "station": "Souk El Arbaa",
-     "arr": null,
-     "dep": "12:44"
-    },
-    {
-     "oncf": "325",
-     "station": "Ksar El Kebir",
-     "arr": null,
-     "dep": "13:20"
-    },
-    {
-     "oncf": "317",
-     "station": "Asilah",
-     "arr": null,
-     "dep": "14:11"
-    },
-    {
-     "oncf": "303",
-     "station": "Tanger Ville",
-     "arr": "14:43",
      "dep": null
     }
    ]
@@ -1788,12 +2113,6 @@
      "dep": "17:08"
     },
     {
-     "oncf": "259",
-     "station": "Sidi Yahya El Gharb",
-     "arr": null,
-     "dep": "17:27"
-    },
-    {
      "oncf": "264",
      "station": "Sidi Slimane",
      "arr": null,
@@ -1897,12 +2216,6 @@
      "dep": "17:23"
     },
     {
-     "oncf": "139",
-     "station": "Settat",
-     "arr": null,
-     "dep": "17:49"
-    },
-    {
      "oncf": "120",
      "station": "Benguerir",
      "arr": null,
@@ -1974,93 +2287,6 @@
      "oncf": "110",
      "station": "Marrakech",
      "arr": "15:37",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "4413",
-   "product": "Al Atlas",
-   "type": "atlas",
-   "stops": [
-    {
-     "oncf": "120",
-     "station": "Benguerir",
-     "arr": null,
-     "dep": "12:51"
-    },
-    {
-     "oncf": "110",
-     "station": "Marrakech",
-     "arr": "13:37",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "4306",
-   "product": "Al Atlas",
-   "type": "atlas",
-   "stops": [
-    {
-     "oncf": "380",
-     "station": "Fes",
-     "arr": null,
-     "dep": "12:55"
-    },
-    {
-     "oncf": "423",
-     "station": "Oued Amlil",
-     "arr": null,
-     "dep": "14:51"
-    },
-    {
-     "oncf": "431",
-     "station": "Taza",
-     "arr": null,
-     "dep": "15:32"
-    },
-    {
-     "oncf": "441",
-     "station": "Guercif",
-     "arr": null,
-     "dep": "16:34"
-    },
-    {
-     "oncf": "451",
-     "station": "Taourirt",
-     "arr": null,
-     "dep": "17:17"
-    },
-    {
-     "oncf": "459",
-     "station": "El Aioun",
-     "arr": null,
-     "dep": "18:07"
-    },
-    {
-     "oncf": "490",
-     "station": "Oujda",
-     "arr": "18:50",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "567",
-   "product": "Al Atlas (regional)",
-   "type": "regional",
-   "stops": [
-    {
-     "oncf": "77",
-     "station": "Youssoufia",
-     "arr": null,
-     "dep": "12:56"
-    },
-    {
-     "oncf": "57",
-     "station": "Safi",
-     "arr": "14:12",
      "dep": null
     }
    ]
@@ -4240,6 +4466,103 @@
      "oncf": "380",
      "station": "Fes",
      "arr": "22:33",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "632",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "380",
+     "station": "Fes",
+     "arr": null,
+     "dep": "15:35"
+    },
+    {
+     "oncf": "367",
+     "station": "Ain Taoujdate",
+     "arr": null,
+     "dep": "15:48"
+    },
+    {
+     "oncf": "365",
+     "station": "Sebaa Aioun",
+     "arr": null,
+     "dep": "15:59"
+    },
+    {
+     "oncf": "363",
+     "station": "Meknes",
+     "arr": null,
+     "dep": "16:13"
+    },
+    {
+     "oncf": "362",
+     "station": "Meknes Al Amir",
+     "arr": null,
+     "dep": "16:18"
+    },
+    {
+     "oncf": "350",
+     "station": "Sidi Kacem",
+     "arr": null,
+     "dep": "17:00"
+    },
+    {
+     "oncf": "264",
+     "station": "Sidi Slimane",
+     "arr": null,
+     "dep": "17:13"
+    },
+    {
+     "oncf": "259",
+     "station": "Sidi Yahya El Gharb",
+     "arr": null,
+     "dep": "17:37"
+    },
+    {
+     "oncf": "250",
+     "station": "Kenitra",
+     "arr": "17:57",
+     "dep": null
+    },
+    {
+     "oncf": "200",
+     "station": "Casa Voyageurs",
+     "arr": null,
+     "dep": "19:43"
+    },
+    {
+     "oncf": "191",
+     "station": "Casa Oasis",
+     "arr": null,
+     "dep": "19:54"
+    },
+    {
+     "oncf": "183",
+     "station": "Berrechid",
+     "arr": null,
+     "dep": "20:23"
+    },
+    {
+     "oncf": "139",
+     "station": "Settat",
+     "arr": null,
+     "dep": "20:49"
+    },
+    {
+     "oncf": "120",
+     "station": "Benguerir",
+     "arr": null,
+     "dep": "21:51"
+    },
+    {
+     "oncf": "110",
+     "station": "Marrakech",
+     "arr": "22:37",
      "dep": null
     }
    ]
@@ -6492,7 +6815,7 @@
     {
      "oncf": "191",
      "station": "Casa Oasis",
-     "arr": null,
+     "arr": "19:26",
      "dep": "19:27"
     },
     {
@@ -6824,6 +7147,50 @@
      "oncf": "190",
      "station": "Aeroport Mohammed V",
      "arr": "20:40",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "6019",
+   "product": "Al Boraq",
+   "type": "boraq",
+   "stops": [
+    {
+     "oncf": "303",
+     "station": "Tanger Ville",
+     "arr": null,
+     "dep": "20:00"
+    },
+    {
+     "oncf": "250",
+     "station": "Kenitra",
+     "arr": "20:50",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "6018",
+   "product": "Al Boraq",
+   "type": "boraq",
+   "stops": [
+    {
+     "oncf": "200",
+     "station": "Casa Voyageurs",
+     "arr": null,
+     "dep": "20:00"
+    },
+    {
+     "oncf": "250",
+     "station": "Kenitra",
+     "arr": "21:25",
+     "dep": "21:28"
+    },
+    {
+     "oncf": "303",
+     "station": "Tanger Ville",
+     "arr": "22:17",
      "dep": null
     }
    ]
@@ -7842,50 +8209,6 @@
      "oncf": "200",
      "station": "Casa Voyageurs",
      "arr": "22:36",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "5924",
-   "product": "Navette aeroport",
-   "type": "airport",
-   "stops": [
-    {
-     "oncf": "200",
-     "station": "Casa Voyageurs",
-     "arr": null,
-     "dep": "22:57"
-    },
-    {
-     "oncf": "191",
-     "station": "Casa Oasis",
-     "arr": null,
-     "dep": "23:08"
-    },
-    {
-     "oncf": "190",
-     "station": "Aeroport Mohammed V",
-     "arr": "23:40",
-     "dep": null
-    }
-   ]
-  },
-  {
-   "number": "5925",
-   "product": "TNR",
-   "type": "tnr",
-   "stops": [
-    {
-     "oncf": "191",
-     "station": "Casa Oasis",
-     "arr": null,
-     "dep": "23:27"
-    },
-    {
-     "oncf": "200",
-     "station": "Casa Voyageurs",
-     "arr": "23:36",
      "dep": null
     }
    ]
