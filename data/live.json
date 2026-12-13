@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13T10:38:50+00:00",
+ "generatedAt": "2026-12-13T18:58:35+00:00",
  "serviceDate": "2026-12-13",
- "source": "oncf-voyages.ma",
- "realtime": false,
+ "source": "oncf-voyages.ma + ONCF app delays",
+ "realtime": true,
  "example": false,
  "trains": [
   {
@@ -1477,7 +1477,7 @@
    ]
   },
   {
-   "number": "4302",
+   "number": "204",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -1559,7 +1559,10 @@
      "arr": "22:41",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 33,
+   "status": "delayed",
+   "code": "4302"
   },
   {
    "number": "583",
@@ -1745,7 +1748,7 @@
    ]
   },
   {
-   "number": "4316",
+   "number": "303",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -1851,7 +1854,10 @@
      "arr": "22:23",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 24,
+   "status": "delayed",
+   "code": "4316"
   },
   {
    "number": "4411",
@@ -3089,7 +3095,7 @@
    ]
   },
   {
-   "number": "615",
+   "number": "618",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -3201,10 +3207,13 @@
      "arr": "20:33",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 42,
+   "status": "delayed",
+   "code": "615"
   },
   {
-   "number": "554",
+   "number": "206",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -3292,7 +3301,10 @@
      "arr": "21:57",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 18,
+   "status": "delayed",
+   "code": "554"
   },
   {
    "number": "616",
@@ -3815,7 +3827,7 @@
    ]
   },
   {
-   "number": "655",
+   "number": "620",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -3927,10 +3939,13 @@
      "arr": "21:33",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "655"
   },
   {
-   "number": "628",
+   "number": "122",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -3982,7 +3997,10 @@
      "arr": "19:37",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 13,
+   "status": "delayed",
+   "code": "628"
   },
   {
    "number": "540",
@@ -4059,7 +4077,7 @@
    ]
   },
   {
-   "number": "776",
+   "number": "305",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -4129,7 +4147,10 @@
      "arr": "19:02",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 87,
+   "status": "delayed",
+   "code": "776"
   },
   {
    "number": "746",
@@ -4604,7 +4625,7 @@
    ]
   },
   {
-   "number": "4414",
+   "number": "124",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -4656,7 +4677,10 @@
      "arr": "20:37",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 43,
+   "status": "delayed",
+   "code": "4414"
   },
   {
    "number": "4416",
@@ -5235,7 +5259,7 @@
    ]
   },
   {
-   "number": "6039",
+   "number": "624",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -5353,7 +5377,10 @@
      "arr": "23:33",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 13,
+   "status": "delayed",
+   "code": "6039"
   },
   {
    "number": "1368",
@@ -5627,7 +5654,7 @@
    ]
   },
   {
-   "number": "597",
+   "number": "48",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -5703,7 +5730,10 @@
      "arr": "19:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 11,
+   "status": "delayed",
+   "code": "597"
   },
   {
    "number": "4295",
@@ -5804,7 +5834,7 @@
    ]
   },
   {
-   "number": "586",
+   "number": "132",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -5886,10 +5916,13 @@
      "arr": "00:37",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "586"
   },
   {
-   "number": "5919",
+   "number": "626",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -5995,10 +6028,13 @@
      "arr": "00:27",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5919"
   },
   {
-   "number": "5918",
+   "number": "622",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -6098,7 +6134,10 @@
      "arr": "22:33",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 14,
+   "status": "delayed",
+   "code": "5918"
   },
   {
    "number": "748",
@@ -6151,7 +6190,7 @@
    ]
   },
   {
-   "number": "5890",
+   "number": "1049",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -6173,10 +6212,13 @@
      "arr": "20:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5890"
   },
   {
-   "number": "607",
+   "number": "47",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -6252,10 +6294,13 @@
      "arr": "19:54",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "607"
   },
   {
-   "number": "754",
+   "number": "664",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -6301,7 +6346,10 @@
      "arr": "19:28",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "754"
   },
   {
    "number": "566",
@@ -6354,7 +6402,7 @@
    ]
   },
   {
-   "number": "657",
+   "number": "130",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -6412,10 +6460,13 @@
      "arr": "23:37",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "657"
   },
   {
-   "number": "610",
+   "number": "52",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -6491,7 +6542,10 @@
      "arr": "20:16",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "610"
   },
   {
    "number": "4309",
@@ -6525,7 +6579,7 @@
    ]
   },
   {
-   "number": "623",
+   "number": "814",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -6571,10 +6625,13 @@
      "arr": "20:10",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "623"
   },
   {
-   "number": "596",
+   "number": "49",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -6638,10 +6695,13 @@
      "arr": "20:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "596"
   },
   {
-   "number": "5920",
+   "number": "628",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -6741,10 +6801,13 @@
      "arr": "01:33",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 11,
+   "status": "delayed",
+   "code": "5920"
   },
   {
-   "number": "5927",
+   "number": "134",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -6820,10 +6883,13 @@
      "arr": "01:44",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5927"
   },
   {
-   "number": "5893",
+   "number": "126",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -6863,10 +6929,13 @@
      "arr": "21:37",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 36,
+   "status": "delayed",
+   "code": "5893"
   },
   {
-   "number": "545",
+   "number": "155",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -6906,10 +6975,13 @@
      "arr": "22:05",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "545"
   },
   {
-   "number": "756",
+   "number": "A31",
    "product": "Navette aeroport",
    "type": "airport",
    "stops": [
@@ -6937,10 +7009,13 @@
      "arr": "19:40",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "756"
   },
   {
-   "number": "5928",
+   "number": "2053",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -6956,10 +7031,13 @@
      "arr": "19:50",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5928"
   },
   {
-   "number": "5878",
+   "number": "1053",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -6981,10 +7059,13 @@
      "arr": "21:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5878"
   },
   {
-   "number": "611",
+   "number": "51",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -7060,10 +7141,13 @@
      "arr": "20:54",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "611"
   },
   {
-   "number": "1169",
+   "number": "905",
    "product": "Al Atlas (regional)",
    "type": "regional",
    "stops": [
@@ -7103,10 +7187,13 @@
      "arr": "22:16",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "1169"
   },
   {
-   "number": "608",
+   "number": "54",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -7182,10 +7269,13 @@
      "arr": "21:02",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "608"
   },
   {
-   "number": "718",
+   "number": "A32",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -7207,10 +7297,13 @@
      "arr": "19:36",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "718"
   },
   {
-   "number": "794",
+   "number": "307",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -7268,10 +7361,13 @@
      "arr": "23:55",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "794"
   },
   {
-   "number": "588",
+   "number": "56",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -7335,10 +7431,13 @@
      "arr": "21:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "588"
   },
   {
-   "number": "4299",
+   "number": "817",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -7366,10 +7465,13 @@
      "arr": "20:54",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "4299"
   },
   {
-   "number": "6989",
+   "number": "681",
    "product": "Al Atlas (regional)",
    "type": "regional",
    "stops": [
@@ -7391,10 +7493,13 @@
      "arr": "21:23",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 8,
+   "status": "delayed",
+   "code": "6989"
   },
   {
-   "number": "625",
+   "number": "816",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -7440,10 +7545,13 @@
      "arr": "21:12",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "625"
   },
   {
-   "number": "1166",
+   "number": "904",
    "product": "Al Atlas (regional)",
    "type": "regional",
    "stops": [
@@ -7501,10 +7609,13 @@
      "arr": "22:01",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "1166"
   },
   {
-   "number": "632",
+   "number": "128",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -7544,10 +7655,13 @@
      "arr": "22:37",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 48,
+   "status": "delayed",
+   "code": "632"
   },
   {
-   "number": "720",
+   "number": "A33",
    "product": "Navette aeroport",
    "type": "airport",
    "stops": [
@@ -7575,10 +7689,13 @@
      "arr": "20:40",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "720"
   },
   {
-   "number": "6019",
+   "number": "2057",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -7594,10 +7711,13 @@
      "arr": "20:50",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "6019"
   },
   {
-   "number": "6018",
+   "number": "1057",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -7619,10 +7739,13 @@
      "arr": "22:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "6018"
   },
   {
-   "number": "594",
+   "number": "55",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -7698,10 +7821,13 @@
      "arr": "21:54",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "594"
   },
   {
-   "number": "549",
+   "number": "MT",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -7765,10 +7891,13 @@
      "arr": "00:39",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "549"
   },
   {
-   "number": "5922",
+   "number": "666",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -7814,7 +7943,10 @@
      "arr": "21:28",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5922"
   },
   {
    "number": "6722",
@@ -7873,7 +8005,7 @@
    ]
   },
   {
-   "number": "797",
+   "number": "507",
    "product": "Train de nuit",
    "type": "night",
    "stops": [
@@ -7913,10 +8045,13 @@
      "arr": "02:20",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "797"
   },
   {
-   "number": "598",
+   "number": "60",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -7992,10 +8127,13 @@
      "arr": "22:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "598"
   },
   {
-   "number": "5923",
+   "number": "818",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -8041,10 +8179,13 @@
      "arr": "22:12",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5923"
   },
   {
-   "number": "591",
+   "number": "57",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -8108,10 +8249,13 @@
      "arr": "22:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "591"
   },
   {
-   "number": "585",
+   "number": "138",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -8151,10 +8295,13 @@
      "arr": "22:57",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "585"
   },
   {
-   "number": "6175",
+   "number": "V15946",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -8194,7 +8341,10 @@
      "arr": "00:25",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "6175"
   },
   {
    "number": "716",
@@ -8228,7 +8378,7 @@
    ]
   },
   {
-   "number": "5929",
+   "number": "2061",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -8244,7 +8394,10 @@
      "arr": "21:50",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5929"
   },
   {
    "number": "5891",
@@ -8462,7 +8615,7 @@
    ]
   },
   {
-   "number": "587",
+   "number": "59",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -8520,10 +8673,13 @@
      "arr": "23:14",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "587"
   },
   {
-   "number": "557",
+   "number": "AM",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -8551,7 +8707,10 @@
      "arr": "03:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "557"
   },
   {
    "number": "725",
@@ -8585,7 +8744,7 @@
    ]
   },
   {
-   "number": "6720",
+   "number": "2065",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -8601,7 +8760,10 @@
      "arr": "22:50",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "6720"
   },
   {
    "number": "6719",
@@ -8629,7 +8791,7 @@
    ]
   },
   {
-   "number": "5916",
+   "number": "61",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -8687,7 +8849,10 @@
      "arr": "23:43",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5916"
   },
   {
    "number": "799",
@@ -8814,7 +8979,7 @@
    ]
   },
   {
-   "number": "4294",
+   "number": "V15885",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -8836,7 +9001,11 @@
      "arr": "04:35",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "4294"
   }
- ]
+ ],
+ "delaysCheckedAt": "2026-12-13T18:58:35+00:00"
 }
