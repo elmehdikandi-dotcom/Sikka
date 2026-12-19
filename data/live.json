@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T15:28:06+00:00",
+ "generatedAt": "2026-12-19T17:57:41+00:00",
  "serviceDate": "2026-12-19",
  "source": "oncf-voyages.ma + ONCF app delays",
  "realtime": true,
@@ -5471,7 +5471,7 @@
      "dep": null
     }
    ],
-   "delayMin": 10,
+   "delayMin": 26,
    "status": "delayed",
    "code": "620"
   },
@@ -5559,8 +5559,8 @@
      "dep": null
     }
    ],
-   "delayMin": 20,
-   "status": "delayed",
+   "delayMin": 0,
+   "status": "on time",
    "code": "4302"
   },
   {
@@ -5653,8 +5653,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 62,
+   "status": "delayed",
    "code": "4416"
   },
   {
@@ -5765,7 +5765,7 @@
      "dep": null
     }
    ],
-   "delayMin": 19,
+   "delayMin": 50,
    "status": "delayed",
    "code": "4316"
   },
@@ -6407,7 +6407,7 @@
      "dep": null
     }
    ],
-   "delayMin": 19,
+   "delayMin": 45,
    "status": "delayed",
    "code": "6035"
   },
@@ -6495,8 +6495,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 24,
+   "status": "delayed",
    "code": "628"
   },
   {
@@ -7004,7 +7004,7 @@
      "dep": null
     }
    ],
-   "delayMin": 35,
+   "delayMin": 41,
    "status": "delayed",
    "code": "615"
   },
@@ -7803,8 +7803,8 @@
      "dep": null
     }
    ],
-   "delayMin": 8,
-   "status": "delayed",
+   "delayMin": 0,
+   "status": "on time",
    "code": "5893"
   },
   {
@@ -7933,8 +7933,8 @@
      "dep": null
     }
    ],
-   "delayMin": 5,
-   "status": "delayed",
+   "delayMin": 0,
+   "status": "on time",
    "code": "655"
   },
   {
@@ -8055,8 +8055,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 90,
+   "status": "delayed",
    "code": "776"
   },
   {
@@ -8729,8 +8729,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 7,
+   "status": "delayed",
    "code": "632"
   },
   {
@@ -9029,8 +9029,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 25,
+   "status": "delayed",
    "code": "675"
   },
   {
@@ -9225,8 +9225,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 7,
+   "status": "delayed",
    "code": "624"
   },
   {
@@ -9295,8 +9295,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 24,
+   "status": "delayed",
    "code": "674"
   },
   {
@@ -9602,7 +9602,7 @@
    "code": "5908"
   },
   {
-   "number": "5889",
+   "number": "1045",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -9624,7 +9624,10 @@
      "arr": "19:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5889"
   },
   {
    "number": "43",
@@ -9704,8 +9707,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 8,
+   "status": "delayed",
    "code": "688"
   },
   {
@@ -9774,8 +9777,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 8,
+   "status": "delayed",
    "code": "606"
   },
   {
@@ -9804,7 +9807,7 @@
    ]
   },
   {
-   "number": "597",
+   "number": "48",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -9880,7 +9883,10 @@
      "arr": "19:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 17,
+   "status": "delayed",
+   "code": "597"
   },
   {
    "number": "4295",
@@ -10184,7 +10190,7 @@
    "code": "5919"
   },
   {
-   "number": "748",
+   "number": "A29",
    "product": "Navette aeroport",
    "type": "airport",
    "stops": [
@@ -10212,7 +10218,10 @@
      "arr": "18:40",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "748"
   },
   {
    "number": "2049",
@@ -10237,7 +10246,7 @@
    "code": "5909"
   },
   {
-   "number": "5890",
+   "number": "1049",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -10259,7 +10268,10 @@
      "arr": "20:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5890"
   },
   {
    "number": "47",
@@ -10424,7 +10436,7 @@
    "code": "566"
   },
   {
-   "number": "755",
+   "number": "A30",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -10446,10 +10458,13 @@
      "arr": "18:36",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "755"
   },
   {
-   "number": "610",
+   "number": "52",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -10519,10 +10534,13 @@
      "arr": "20:16",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "610"
   },
   {
-   "number": "4309",
+   "number": "815",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -10550,7 +10568,10 @@
      "arr": "19:54",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "4309"
   },
   {
    "number": "814",
@@ -10605,7 +10626,7 @@
    "code": "623"
   },
   {
-   "number": "596",
+   "number": "49",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -10669,7 +10690,10 @@
      "arr": "20:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "596"
   },
   {
    "number": "134",
@@ -10770,7 +10794,7 @@
    "code": "545"
   },
   {
-   "number": "756",
+   "number": "A31",
    "product": "Navette aeroport",
    "type": "airport",
    "stops": [
@@ -10798,7 +10822,10 @@
      "arr": "19:40",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "756"
   },
   {
    "number": "2053",
@@ -10823,7 +10850,7 @@
    "code": "5928"
   },
   {
-   "number": "5878",
+   "number": "1053",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -10845,10 +10872,13 @@
      "arr": "21:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5878"
   },
   {
-   "number": "611",
+   "number": "51",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -10924,7 +10954,10 @@
      "arr": "20:54",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "611"
   },
   {
    "number": "905",
@@ -10973,7 +11006,7 @@
    "code": "1169"
   },
   {
-   "number": "608",
+   "number": "54",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11043,7 +11076,10 @@
      "arr": "21:02",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "608"
   },
   {
    "number": "718",
@@ -11402,7 +11438,7 @@
    ]
   },
   {
-   "number": "594",
+   "number": "55",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11478,10 +11514,13 @@
      "arr": "21:54",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "594"
   },
   {
-   "number": "549",
+   "number": "MT",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -11545,10 +11584,13 @@
      "arr": "00:39",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "549"
   },
   {
-   "number": "5922",
+   "number": "666",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11594,7 +11636,10 @@
      "arr": "21:28",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5922"
   },
   {
    "number": "6722",
@@ -11778,7 +11823,7 @@
    "code": "5923"
   },
   {
-   "number": "591",
+   "number": "57",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11842,7 +11887,10 @@
      "arr": "22:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "591"
   },
   {
    "number": "716",
@@ -12053,7 +12101,7 @@
    ]
   },
   {
-   "number": "587",
+   "number": "59",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -12111,7 +12159,10 @@
      "arr": "23:14",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "587"
   },
   {
    "number": "725",
@@ -12269,5 +12320,5 @@
    ]
   }
  ],
- "delaysCheckedAt": "2026-12-19T15:28:06+00:00"
+ "delaysCheckedAt": "2026-12-19T17:57:41+00:00"
 }
