@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T19:39:15+00:00",
+ "generatedAt": "2026-12-20T22:54:39+00:00",
  "serviceDate": "2026-12-20",
  "source": "oncf-voyages.ma + ONCF app delays",
  "realtime": true,
@@ -235,8 +235,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 20,
+   "status": "delayed",
    "code": "579"
   },
   {
@@ -1289,7 +1289,7 @@
    "code": "652"
   },
   {
-   "number": "799",
+   "number": "139",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -1371,7 +1371,10 @@
      "arr": "02:11",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 7,
+   "status": "delayed",
+   "code": "799"
   },
   {
    "number": "1168",
@@ -8522,7 +8525,7 @@
      "dep": null
     }
    ],
-   "delayMin": 20,
+   "delayMin": 52,
    "status": "delayed",
    "code": "6039"
   },
@@ -9191,8 +9194,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 50,
+   "status": "delayed",
    "code": "5919"
   },
   {
@@ -9797,8 +9800,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 10,
+   "status": "delayed",
    "code": "5920"
   },
   {
@@ -10363,7 +10366,7 @@
      "dep": null
     }
    ],
-   "delayMin": 16,
+   "delayMin": 62,
    "status": "delayed",
    "code": "794"
   },
@@ -11565,8 +11568,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 15,
+   "status": "delayed",
    "code": "5916"
   },
   {
@@ -11589,7 +11592,7 @@
    ]
   },
   {
-   "number": "5924",
+   "number": "A39",
    "product": "Navette aeroport",
    "type": "airport",
    "stops": [
@@ -11611,10 +11614,13 @@
      "arr": "23:40",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5924"
   },
   {
-   "number": "5925",
+   "number": "A40",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11630,8 +11636,11 @@
      "arr": "23:36",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5925"
   }
  ],
- "delaysCheckedAt": "2026-12-20T19:39:15+00:00"
+ "delaysCheckedAt": "2026-12-20T22:54:39+00:00"
 }
