@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:03:27+00:00",
+ "generatedAt": "2026-12-22T23:13:24+00:00",
  "serviceDate": "2026-12-22",
  "source": "oncf-voyages.ma + ONCF app delays",
  "realtime": true,
@@ -59,8 +59,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 19,
+   "status": "delayed",
    "code": "557"
   },
   {
@@ -201,7 +201,7 @@
    "code": "797"
   },
   {
-   "number": "579",
+   "number": "MA",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -295,7 +295,10 @@
      "arr": "01:07",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 17,
+   "status": "delayed",
+   "code": "579"
   },
   {
    "number": "690",
@@ -1571,7 +1574,7 @@
    "code": "652"
   },
   {
-   "number": "799",
+   "number": "139",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -1653,7 +1656,10 @@
      "arr": "02:11",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "799"
   },
   {
    "number": "1168",
@@ -9935,7 +9941,7 @@
      "dep": null
     }
    ],
-   "delayMin": 24,
+   "delayMin": 26,
    "status": "delayed",
    "code": "586"
   },
@@ -11034,8 +11040,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 85,
+   "status": "delayed",
    "code": "794"
   },
   {
@@ -11462,8 +11468,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 6,
+   "status": "delayed",
    "code": "549"
   },
   {
@@ -12174,7 +12180,7 @@
    ]
   },
   {
-   "number": "5925",
+   "number": "A40",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -12190,8 +12196,11 @@
      "arr": "23:36",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5925"
   }
  ],
- "delaysCheckedAt": "2026-12-22T18:03:27+00:00"
+ "delaysCheckedAt": "2026-12-22T23:13:24+00:00"
 }
