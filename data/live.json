@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T18:08:00+00:00",
+ "generatedAt": "2026-12-23T23:02:36+00:00",
  "serviceDate": "2026-12-23",
  "source": "oncf-voyages.ma + ONCF app delays",
  "realtime": true,
@@ -134,7 +134,7 @@
    "code": "797"
   },
   {
-   "number": "579",
+   "number": "MA",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -234,7 +234,10 @@
      "arr": "01:07",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 19,
+   "status": "delayed",
+   "code": "579"
   },
   {
    "number": "600",
@@ -1713,7 +1716,7 @@
    "code": "652"
   },
   {
-   "number": "799",
+   "number": "139",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -1795,7 +1798,10 @@
      "arr": "02:11",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 5,
+   "status": "delayed",
+   "code": "799"
   },
   {
    "number": "1168",
@@ -9417,7 +9423,7 @@
      "dep": null
     }
    ],
-   "delayMin": 35,
+   "delayMin": 55,
    "status": "delayed",
    "code": "657"
   },
@@ -9971,7 +9977,7 @@
      "dep": null
     }
    ],
-   "delayMin": 35,
+   "delayMin": 65,
    "status": "delayed",
    "code": "586"
   },
@@ -11067,8 +11073,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 66,
+   "status": "delayed",
    "code": "794"
   },
   {
@@ -12204,7 +12210,7 @@
    ]
   },
   {
-   "number": "5924",
+   "number": "A39",
    "product": "Navette aeroport",
    "type": "airport",
    "stops": [
@@ -12226,10 +12232,13 @@
      "arr": "23:40",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5924"
   },
   {
-   "number": "5925",
+   "number": "A40",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -12245,8 +12254,11 @@
      "arr": "23:36",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5925"
   }
  ],
- "delaysCheckedAt": "2026-12-23T18:08:00+00:00"
+ "delaysCheckedAt": "2026-12-23T23:02:36+00:00"
 }
