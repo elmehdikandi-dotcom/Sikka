@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T17:25:43+00:00",
+ "generatedAt": "2026-12-27T21:34:38+00:00",
  "serviceDate": "2026-12-27",
  "source": "oncf-voyages.ma + ONCF app delays",
  "realtime": true,
@@ -134,7 +134,7 @@
    "code": "557"
   },
   {
-   "number": "579",
+   "number": "MA",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -234,7 +234,10 @@
      "arr": "01:07",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 11,
+   "status": "delayed",
+   "code": "579"
   },
   {
    "number": "678",
@@ -1289,7 +1292,7 @@
    ]
   },
   {
-   "number": "799",
+   "number": "139",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -1371,7 +1374,10 @@
      "arr": "02:11",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "799"
   },
   {
    "number": "1168",
@@ -4633,8 +4639,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 34,
+   "status": "delayed",
    "code": "4302"
   },
   {
@@ -7525,12 +7531,12 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 40,
+   "status": "delayed",
    "code": "5918"
   },
   {
-   "number": "632",
+   "number": "128",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -7624,7 +7630,10 @@
      "arr": "22:37",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 37,
+   "status": "delayed",
+   "code": "632"
   },
   {
    "number": "744",
@@ -8297,8 +8306,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 100,
+   "status": "delayed",
    "code": "6039"
   },
   {
@@ -8881,8 +8890,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 6,
+   "status": "delayed",
    "code": "586"
   },
   {
@@ -8993,8 +9002,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 59,
+   "status": "delayed",
    "code": "5919"
   },
   {
@@ -9147,7 +9156,7 @@
      "dep": null
     }
    ],
-   "delayMin": 7,
+   "delayMin": 26,
    "status": "delayed",
    "code": "657"
   },
@@ -9681,8 +9690,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 6,
+   "status": "delayed",
    "code": "5920"
   },
   {
@@ -9763,8 +9772,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 5,
+   "status": "delayed",
    "code": "5927"
   },
   {
@@ -9809,7 +9818,7 @@
      "dep": null
     }
    ],
-   "delayMin": 15,
+   "delayMin": 46,
    "status": "delayed",
    "code": "5893"
   },
@@ -10064,8 +10073,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 37,
+   "status": "delayed",
    "code": "1169"
   },
   {
@@ -10232,8 +10241,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 17,
+   "status": "delayed",
    "code": "794"
   },
   {
@@ -10532,7 +10541,7 @@
    "code": "6019"
   },
   {
-   "number": "6018",
+   "number": "1057",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -10554,7 +10563,10 @@
      "arr": "22:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 32,
+   "status": "delayed",
+   "code": "6018"
   },
   {
    "number": "55",
@@ -10634,8 +10646,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 73,
+   "status": "delayed",
    "code": "594"
   },
   {
@@ -10817,7 +10829,7 @@
    ]
   },
   {
-   "number": "598",
+   "number": "60",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -10893,7 +10905,10 @@
      "arr": "22:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 11,
+   "status": "delayed",
+   "code": "598"
   },
   {
    "number": "818",
@@ -10943,8 +10958,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 28,
+   "status": "delayed",
    "code": "5923"
   },
   {
@@ -11013,8 +11028,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 45,
+   "status": "delayed",
    "code": "591"
   },
   {
@@ -11117,7 +11132,7 @@
    "code": "5929"
   },
   {
-   "number": "5891",
+   "number": "1061",
    "product": "Al Boraq",
    "type": "boraq",
    "stops": [
@@ -11139,10 +11154,13 @@
      "arr": "23:17",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 10,
+   "status": "delayed",
+   "code": "5891"
   },
   {
-   "number": "593",
+   "number": "62",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11200,7 +11218,10 @@
      "arr": "23:01",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "593"
   },
   {
    "number": "726",
@@ -11228,7 +11249,7 @@
    ]
   },
   {
-   "number": "6721",
+   "number": "819",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11256,10 +11277,13 @@
      "arr": "22:54",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "6721"
   },
   {
-   "number": "587",
+   "number": "59",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11317,10 +11341,13 @@
      "arr": "23:14",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "587"
   },
   {
-   "number": "725",
+   "number": "A37",
    "product": "Navette aeroport",
    "type": "airport",
    "stops": [
@@ -11348,10 +11375,13 @@
      "arr": "22:40",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "725"
   },
   {
-   "number": "5916",
+   "number": "61",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11409,10 +11439,13 @@
      "arr": "23:43",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5916"
   },
   {
-   "number": "721",
+   "number": "A38",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11428,10 +11461,13 @@
      "arr": "22:36",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "721"
   },
   {
-   "number": "5924",
+   "number": "A39",
    "product": "Navette aeroport",
    "type": "airport",
    "stops": [
@@ -11453,10 +11489,13 @@
      "arr": "23:40",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5924"
   },
   {
-   "number": "5925",
+   "number": "A40",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -11472,8 +11511,11 @@
      "arr": "23:36",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "5925"
   }
  ],
- "delaysCheckedAt": "2026-12-27T17:25:43+00:00"
+ "delaysCheckedAt": "2026-12-27T21:34:38+00:00"
 }
