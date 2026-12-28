@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T12:56:37+00:00",
+ "generatedAt": "2026-12-28T23:18:40+00:00",
  "serviceDate": "2026-12-28",
  "source": "oncf-voyages.ma + ONCF app delays",
  "realtime": true,
@@ -128,7 +128,7 @@
    "code": "557"
   },
   {
-   "number": "579",
+   "number": "MA",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -228,7 +228,10 @@
      "arr": "01:07",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "579"
   },
   {
    "number": "686",
@@ -1740,7 +1743,7 @@
    "code": "652"
   },
   {
-   "number": "799",
+   "number": "139",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -1822,7 +1825,10 @@
      "arr": "02:11",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 0,
+   "status": "on time",
+   "code": "799"
   },
   {
    "number": "1168",
@@ -10001,12 +10007,12 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 48,
+   "status": "delayed",
    "code": "586"
   },
   {
-   "number": "5919",
+   "number": "626",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -10112,7 +10118,10 @@
      "arr": "00:27",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 14,
+   "status": "delayed",
+   "code": "5919"
   },
   {
    "number": "748",
@@ -11061,8 +11070,8 @@
      "dep": null
     }
    ],
-   "delayMin": 0,
-   "status": "on time",
+   "delayMin": 18,
+   "status": "delayed",
    "code": "794"
   },
   {
@@ -11415,7 +11424,7 @@
    ]
   },
   {
-   "number": "549",
+   "number": "MT",
    "product": "Al Atlas",
    "type": "atlas",
    "stops": [
@@ -11479,7 +11488,10 @@
      "arr": "00:39",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 10,
+   "status": "delayed",
+   "code": "549"
   },
   {
    "number": "5922",
@@ -12174,7 +12186,7 @@
    ]
   },
   {
-   "number": "5925",
+   "number": "A40",
    "product": "TNR",
    "type": "tnr",
    "stops": [
@@ -12190,8 +12202,11 @@
      "arr": "23:36",
      "dep": null
     }
-   ]
+   ],
+   "delayMin": 6,
+   "status": "delayed",
+   "code": "5925"
   }
  ],
- "delaysCheckedAt": "2026-12-28T12:56:37+00:00"
+ "delaysCheckedAt": "2026-12-28T23:18:40+00:00"
 }
