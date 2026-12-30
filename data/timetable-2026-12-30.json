@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23T03:58:37+00:00",
- "serviceDate": "2026-12-23",
+ "generatedAt": "2026-12-30T04:04:35+00:00",
+ "serviceDate": "2026-12-30",
  "source": "oncf-voyages.ma",
  "realtime": false,
  "example": false,
@@ -527,6 +527,30 @@
      "dep": "06:20"
     },
     {
+     "oncf": "139",
+     "station": "Settat",
+     "arr": null,
+     "dep": "07:23"
+    },
+    {
+     "oncf": "183",
+     "station": "Berrechid",
+     "arr": null,
+     "dep": "07:44"
+    },
+    {
+     "oncf": "187",
+     "station": "Bouskoura",
+     "arr": null,
+     "dep": "08:00"
+    },
+    {
+     "oncf": "191",
+     "station": "Casa Oasis",
+     "arr": "08:13",
+     "dep": "08:14"
+    },
+    {
      "oncf": "200",
      "station": "Casa Voyageurs",
      "arr": "08:24",
@@ -713,6 +737,30 @@
      "station": "Tanger Ville",
      "arr": null,
      "dep": "05:45"
+    },
+    {
+     "oncf": "317",
+     "station": "Asilah",
+     "arr": null,
+     "dep": "06:22"
+    },
+    {
+     "oncf": "325",
+     "station": "Ksar El Kebir",
+     "arr": null,
+     "dep": "07:06"
+    },
+    {
+     "oncf": "337",
+     "station": "Souk El Arbaa",
+     "arr": null,
+     "dep": "07:39"
+    },
+    {
+     "oncf": "339",
+     "station": "Mechra Bel Ksiri",
+     "arr": null,
+     "dep": "07:51"
     },
     {
      "oncf": "259",
@@ -4554,6 +4602,30 @@
      "station": "Tanger Ville",
      "arr": null,
      "dep": "10:30"
+    },
+    {
+     "oncf": "317",
+     "station": "Asilah",
+     "arr": null,
+     "dep": "11:08"
+    },
+    {
+     "oncf": "325",
+     "station": "Ksar El Kebir",
+     "arr": null,
+     "dep": "12:11"
+    },
+    {
+     "oncf": "337",
+     "station": "Souk El Arbaa",
+     "arr": null,
+     "dep": "12:49"
+    },
+    {
+     "oncf": "339",
+     "station": "Mechra Bel Ksiri",
+     "arr": null,
+     "dep": "13:05"
     },
     {
      "oncf": "259",
@@ -11290,25 +11362,6 @@
    ]
   },
   {
-   "number": "6168",
-   "product": "TNR",
-   "type": "tnr",
-   "stops": [
-    {
-     "oncf": "363",
-     "station": "Meknes",
-     "arr": null,
-     "dep": "20:20"
-    },
-    {
-     "oncf": "380",
-     "station": "Fes",
-     "arr": "20:57",
-     "dep": null
-    }
-   ]
-  },
-  {
    "number": "598",
    "product": "TNR",
    "type": "tnr",
@@ -11907,6 +11960,31 @@
      "oncf": "200",
      "station": "Casa Voyageurs",
      "arr": "23:36",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "number": "5854",
+   "product": "Al Atlas",
+   "type": "atlas",
+   "stops": [
+    {
+     "oncf": "303",
+     "station": "Tanger Ville",
+     "arr": null,
+     "dep": "23:50"
+    },
+    {
+     "oncf": "350",
+     "station": "Sidi Kacem",
+     "arr": "02:48",
+     "dep": null
+    },
+    {
+     "oncf": "250",
+     "station": "Kenitra",
+     "arr": "04:35",
      "dep": null
     }
    ]
